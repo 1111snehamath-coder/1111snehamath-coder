@@ -48,6 +48,7 @@ With **5+ years of IT experience** across Generative AI, Data Engineering, and A
 
 ## 📌 Featured
 
+- **[rag-document-chatbot](https://github.com/1111snehamath-coder/rag-document-chatbot)** — RAG document chatbot built with Python, FastAPI, Streamlit, and Azure OpenAI, with cited answers over your own documents.
 - **[trending-repos](https://github.com/1111snehamath-coder/trending-repos)** — The most trending GitHub repositories, refreshed automatically every day.
 
 ## 🎓 Education
