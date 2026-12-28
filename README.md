@@ -53,7 +53,7 @@ With **5+ years of IT experience** across Generative AI, Data Engineering, and A
 ## 🎓 Education
 
 **BCA** — Rani Channamma University
-
+**MCA** — JAIN University Bengaluru
 ---
 
 _Thanks for visiting my profile. Feel free to explore my repositories and connect._
